@@ -1,0 +1,227 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fb;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.container {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 32px;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+#date {
+    color: gray;
+    font-size: 15px;
+}
+
+.todo-input {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#taskInput {
+    flex: 1;
+    padding: 15px;
+    border: 2px solid #ddd;
+    border-radius: 12px;
+    font-size: 16px;
+    outline: none;
+    transition: 0.3s;
+}
+
+#taskInput:focus {
+    border-color: #4a90e2;
+}
+
+#addButton {
+    padding: 15px 20px;
+    border: none;
+    border-radius: 12px;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+#addButton:hover {
+    background: #357bd8;
+}
+
+.todo-list {
+    margin-bottom: 25px;
+}
+
+#taskList {
+    list-style: none;
+}
+
+.task {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #f3f5f8;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 12px;
+    transition: 0.3s;
+}
+
+.task:hover {
+    transform: translateY(-2px);
+}
+
+.task.completed span {
+    text-decoration: line-through;
+    color: gray;
+}
+
+.buttons {
+    display: flex;
+    gap: 8px;
+}
+
+.complete-btn,
+.edit-btn,
+.delete-btn {
+    border: none;
+    padding: 8px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+
+.complete-btn {
+    background: #2ecc71;
+}
+
+.complete-btn:hover {
+    background: #27ae60;
+}
+
+.edit-btn {
+    background: #f39c12;
+}
+
+.edit-btn:hover {
+    background: #d68910;
+}
+
+.delete-btn {
+    background: #e74c3c;
+}
+
+.delete-btn:hover {
+    background: #c0392b;
+}
+
+.todo-info {
+    text-align: center;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.actions {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.actions button {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: #333;
+    color: white;
+    transition: 0.3s;
+}
+
+.actions button:hover {
+    background: black;
+}
+
+.dark-mode {
+    background: #181818;
+}
+
+.dark-mode .container {
+    background: #252525;
+}
+
+.dark-mode h1,
+.dark-mode p,
+.dark-mode span {
+    color: white;
+}
+
+.dark-mode #taskInput {
+    background: #333;
+    color: white;
+    border-color: #555;
+}
+
+.dark-mode .task {
+    background: #3b3b3b;
+}
+
+.dark-mode .actions button {
+    background: #555;
+}
+
+.dark-mode .actions button:hover {
+    background: #777;
+}
+
+@media (max-width: 600px) {
+
+    .container {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .todo-input {
+        flex-direction: column;
+    }
+
+    #addButton {
+        width: 100%;
+    }
+
+    .actions {
+        flex-direction: column;
+    }
+
+}
+    
+
+    
+
+
