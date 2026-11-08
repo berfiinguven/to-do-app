@@ -1,0 +1,189 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta
+        name="description"
+        content="A simple and beautiful task manager to organize your day."
+    >
+
+    <title>My Todo App | Daily Planner</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- HEADER -->
+        <header class="app-header">
+            <div class="header-top">
+                <span class="app-label">MY DAILY PLANNER</span>
+
+                <button
+                    id="darkModeButton"
+                    class="theme-toggle"
+                    type="button"
+                    aria-label="Toggle dark mode"
+                    aria-pressed="false"
+                >
+                    🌙
+                </button>
+            </div>
+
+            <h1>My Todo App <span>✨</span></h1>
+
+            <p class="subtitle">
+                Stay organized, one task at a time.
+            </p>
+
+            <p id="date"></p>
+        </header>
+
+
+        <!-- ADD NEW TASK -->
+        <section class="todo-input" aria-label="Add new task">
+
+            <label for="taskInput" class="sr-only">
+                New task
+            </label>
+
+            <input
+                type="text"
+                id="taskInput"
+                placeholder="What do you need to do?"
+                maxlength="150"
+                autocomplete="off"
+            >
+
+            <button id="addButton" type="button">
+                + Add Task
+            </button>
+
+        </section>
+
+
+        <!-- PROGRESS SECTION -->
+        <section class="progress-section">
+
+            <div class="progress-header">
+                <div>
+                    <h2>Your Progress</h2>
+                    <p class="progress-description">
+                        Keep going, you've got this!
+                    </p>
+                </div>
+
+                <span id="progressText">0%</span>
+            </div>
+
+            <div
+                class="progress-bar"
+                id="progressBar"
+                role="progressbar"
+                aria-label="Tasks completed"
+                aria-valuemin="0"
+                aria-valuemax="100"
+                aria-valuenow="0"
+            >
+                <div id="progressFill"></div>
+            </div>
+
+            <p id="progressCount" class="progress-count">
+                0 of 0 tasks completed
+            </p>
+
+        </section>
+
+
+        <!-- TASK SECTION -->
+        <section class="tasks-section">
+
+            <div class="section-heading">
+                <h2>My Tasks</h2>
+
+                <span class="task-badge">
+                    <span id="taskCount">0</span> left
+                </span>
+            </div>
+
+
+            <!-- FILTER BUTTONS -->
+            <div class="task-filters" aria-label="Filter tasks">
+
+                <button
+                    class="filter-btn active"
+                    data-filter="all"
+                    type="button"
+                    aria-pressed="true"
+                >
+                    All
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="active"
+                    type="button"
+                    aria-pressed="false"
+                >
+                    Active
+                </button>
+
+                <button
+                    class="filter-btn"
+                    data-filter="completed"
+                    type="button"
+                    aria-pressed="false"
+                >
+                    Completed
+                </button>
+
+            </div>
+
+
+            <!-- TASK LIST -->
+            <div class="todo-list">
+                <ul id="taskList"></ul>
+            </div>
+
+
+            <!-- EMPTY STATE -->
+            <div id="emptyState" class="empty-state" hidden>
+                <div class="empty-icon">📝</div>
+
+                <h3 id="emptyTitle">No tasks yet!</h3>
+
+                <p id="emptyMessage">
+                    Add your first task and get started.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- BOTTOM ACTIONS -->
+        <section class="actions">
+
+            <button id="clearCompleted" type="button">
+                Clear Completed
+            </button>
+
+        </section>
+
+
+        <!-- FOOTER -->
+        <footer class="app-footer">
+            <p>Made with 💜 for productive days</p>
+        </footer>
+
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
